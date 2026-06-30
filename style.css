@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    color: white;
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+.container{
+    width: 100%;
+    max-width:500px ;
+    height: auto;   
+    
+}
+
+.container h1{
+    height: max-content;
+    padding: 1rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.time-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    padding: 1rem;
+    background-color:#2c2d2d;
+    box-shadow: 0 0 20px blue;
+}
+
+#time-show{
+    font-size: 100px;
+}
+#amPm{
+    color: blue;
+    font-size:x-large;
+    position: relative;
+    top: 1.5rem;
+    left: .5rem;
+}
